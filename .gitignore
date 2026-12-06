@@ -1,22 +1,53 @@
-
+# ==========================================
 # Rust build artifacts
-target/
+# ==========================================
 
-# Compiled binaries
-main
+# Cargo build directory
+/target/
 
-# Debug symbols
+# ==========================================
+# Compiled standalone Rust executables
+# ==========================================
+
+/main
+/boolean_comparison
+/solar_conditions
+
+# ==========================================
+# Debug symbols and profiling
+# ==========================================
+
 *.pdb
+*.dSYM/
 
-# IDE settings
+# ==========================================
+# IDE and editor configuration
+# ==========================================
+
 .vscode/
 .idea/
 
-# OS-generated files
+# ==========================================
+# Operating system files
+# ==========================================
+
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Backup files
+# ==========================================
+# Temporary files and backups
+# ==========================================
+
 *.bak
 *.swp
+*.swo
 *~
+
+# ==========================================
+# Environment and local configuration
+# ==========================================
+
+.env
+.env.*
+!.env.example
